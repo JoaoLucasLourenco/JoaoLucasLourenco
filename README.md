@@ -1,8 +1,6 @@
-### Hi there! My name is João / Olá! Eu sou o João 👋
+### Hi there! I'm João / Olá! Eu sou o João 👋
 
-
-- 🔭 I’m currently working on UNIFAL / Estou atualmente trabalhando na Universidade Federal de Alfenas
-- 🌱 I’m currently learning React, Asp.Net, EF / Estudando React, Asp.Net, EF
-- 👯 I’m looking to work as intern / Buscando trabalhar como estagiário
-- 📫 How to reach me jao.lucas.lourenco@gmail.com / Como me contatar: jao.lucas.lourenco@gmail.com
-
+- 🔭 I'm currently working at **GA Agrossoluções** as a Mid-level Full Stack Developer / Atualmente trabalho na **GA Agrossoluções** como Desenvolvedor Full Stack Pleno
+- 🌱 My daily stack: React, ASP.NET, .NET, Entity Framework, PostgreSQL and SQL Server / Minha stack do dia a dia: React, ASP.NET, .NET, Entity Framework, PostgreSQL e SQL Server
+- ⚙️ I work on maintaining, optimizing and modernizing legacy systems / Trabalho com sustentação, otimização e modernização de sistemas legados
+- 📫 How to reach me: jao.lucas.lourenco@gmail.com / Como me contatar: jao.lucas.lourenco@gmail.com
